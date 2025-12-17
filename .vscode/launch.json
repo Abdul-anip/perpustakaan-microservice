@@ -1,0 +1,229 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "PeminjamanQueryServiceApplication",
+      "request": "launch",
+      "mainClass": "com.gio.peminjaman_query_service.PeminjamanQueryServiceApplication"
+    },
+    {
+      "type": "java",
+      "name": "ApiGatewayPustakaApplication",
+      "request": "launch",
+      "mainClass": "com.gio.api_gateway_pustaka.ApiGatewayPustakaApplication"
+    },
+    {
+      "type": "java",
+      "name": "PustakaApiGatewayApplication",
+      "request": "launch",
+      "mainClass": "com.gio.pustaka_api_gateway.PustakaApiGatewayApplication"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-AnggotaServiceApplication<anggota-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.anggota_service.AnggotaServiceApplication",
+      "projectName": "anggota-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env",
+      "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=40321 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=anggota-service"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-BukuServiceApplication<buku-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.buku_service.BukuServiceApplication",
+      "projectName": "buku-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env",
+      "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=42053 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=buku-service"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-EurekaServerApplication<eureka-server>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.eureka_server.EurekaServerApplication",
+      "projectName": "eureka-server",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env",
+      "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=40649 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=eureka-server"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-PeminjamanServiceApplication<peminjaman-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.peminjaman_service.PeminjamanServiceApplication",
+      "projectName": "peminjaman-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env",
+      "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=33051 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=peminjaman-service"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-PengembalianServiceApplication<pengembalian-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.pengembalian_service.PengembalianServiceApplication",
+      "projectName": "pengembalian-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env",
+      "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=33681 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=pengembalian-service"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-ApiGatewayPustakaApplication<api-gateway-pustaka>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.api_gateway_pustaka.ApiGatewayPustakaApplication",
+      "projectName": "api-gateway-pustaka",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env",
+      "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=33735 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=api-gateway-pustaka"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-RabbitmqPengembalianServiceApplication<rabbitmq-pengembalian-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.rabbitmq_pengembalian_service.RabbitmqPengembalianServiceApplication",
+      "projectName": "rabbitmq-pengembalian-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-RabbitmqPeminjamanServiceApplication<rabbitmq-peminjaman-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.rabbitmq_peminjaman_service.RabbitmqPeminjamanServiceApplication",
+      "projectName": "rabbitmq-peminjaman-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env",
+      "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=41779 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=rabbitmq-peminjaman-service"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-PeminjamanCommandServiceApplication<peminjaman-command-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.peminjaman_command_service.PeminjamanCommandServiceApplication",
+      "projectName": "peminjaman-command-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-PeminjamanQueryServiceApplication<peminjaman-query-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.peminjaman_query_service.PeminjamanQueryServiceApplication",
+      "projectName": "peminjaman-query-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-AnggotaServiceApplication<anggota-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anip.anggota_service.AnggotaServiceApplication",
+      "projectName": "anggota-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-ApiGatewayPustakaApplication<api-gateway-pustaka>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anip.api_gateway_pustaka.ApiGatewayPustakaApplication",
+      "projectName": "api-gateway-pustaka",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-BukuServiceApplication<buku-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anip.buku_service.BukuServiceApplication",
+      "projectName": "buku-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-EurekaServerApplication<eureka-server>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anip.eureka_server.EurekaServerApplication",
+      "projectName": "eureka-server",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-PeminjamanCommandServiceApplication<peminjaman-command-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anip.peminjaman_command_service.PeminjamanCommandServiceApplication",
+      "projectName": "peminjaman-command-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-PeminjamanQueryServiceApplication<peminjaman-query-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anip.peminjaman_query_service.PeminjamanQueryServiceApplication",
+      "projectName": "peminjaman-query-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-PeminjamanServiceApplication<peminjaman-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anip.peminjaman_service.PeminjamanServiceApplication",
+      "projectName": "peminjaman-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-PengembalianServiceApplication<pengembalian-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anip.pengembalian_service.PengembalianServiceApplication",
+      "projectName": "pengembalian-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-RabbitmqPeminjamanServiceApplication<rabbitmq-peminjaman-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anip.rabbitmq_peminjaman_service.RabbitmqPeminjamanServiceApplication",
+      "projectName": "rabbitmq-peminjaman-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-RabbitmqPengembalianServiceApplication<rabbitmq-pengembalian-service>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anip.rabbitmq_pengembalian_service.RabbitmqPengembalianServiceApplication",
+      "projectName": "rabbitmq-pengembalian-service",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
