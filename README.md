@@ -137,10 +137,8 @@ Base URL `http://localhost:8084/`
 
 ```json
 {
-  "peminjamanId": 1,
-  "tanggalDikembalikan": "2025-12-02",
-  "terlambat": "1 hari",
-  "denda": 5000.0
+  "peminjamanId": 97,
+  "tanggalDikembalikan": "2025-12-02"
 }
 ```
 

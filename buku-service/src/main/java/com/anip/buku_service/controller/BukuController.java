@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.PutMapping;
 
 import com.anip.buku_service.model.Buku;
 import com.anip.buku_service.service.BukuService;
@@ -37,6 +38,12 @@ public class BukuController {
   @PostMapping
   public Buku createBuku(@RequestBody Buku buku){
     return bukuService.createBuku(buku);
+  }
+
+  @PutMapping("/{id}")
+  public ResponseEntity<Buku> updateBuku(@PathVariable Long id, @RequestBody    Buku buku){
+    Buku updatedBuku = bukuService.updateBuku(id, buku);
+    return updatedBuku != null ? ResponseEntity.ok(updatedBuku) : ResponseEntity.notFound().build();
   }
 
   @DeleteMapping("/{id}")

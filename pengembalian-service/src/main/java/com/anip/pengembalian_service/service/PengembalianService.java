@@ -2,6 +2,9 @@ package com.anip.pengembalian_service.service;
 
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
+import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
@@ -49,32 +52,30 @@ public class PengembalianService {
     // ===============================
     // CREATE
     // ===============================
-    public Pengembalian createPengembalian(Pengembalian pengembalian) throws ParseException {
+public Pengembalian createPengembalian(Pengembalian pengembalian) {
+    Peminjaman peminjaman = getPeminjaman(pengembalian.getPeminjamanId());
 
-        Peminjaman peminjaman = getPeminjaman(pengembalian.getPeminjamanId());
-
-        if (peminjaman == null) {
-            throw new RuntimeException(
-                "Data peminjaman tidak ditemukan untuk id: " + pengembalian.getPeminjamanId()
-            );
-        }
-
-        SimpleDateFormat sdf = new SimpleDateFormat("dd-MM-yyyy");
-
-        Date tanggalKembali = sdf.parse(peminjaman.getTanggalKembali());
-        Date tanggalDikembalikan = sdf.parse(pengembalian.getTanggalDikembalikan());
-
-        long selisih = tanggalDikembalikan.getTime() - tanggalKembali.getTime();
-        long terlambat = selisih <= 0 ? 0 :
-                TimeUnit.DAYS.convert(selisih, TimeUnit.MILLISECONDS);
-
-        double denda = terlambat * 1000;
-
-        pengembalian.setTerlambat(terlambat + " Hari");
-        pengembalian.setDenda(denda);
-
-        return pengembalianRepository.save(pengembalian);
+    if (peminjaman == null) {
+        throw new RuntimeException("Data peminjaman tidak ditemukan");
     }
+
+    DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd");
+    LocalDate tanggalKembali = LocalDate.parse(peminjaman.getTanggalKembali(), formatter);
+    LocalDate tanggalDikembalikan = LocalDate.parse(pengembalian.getTanggalDikembalikan(), formatter);
+    
+    long terlambat = ChronoUnit.DAYS.between(
+        tanggalKembali, 
+        tanggalDikembalikan
+    );
+    
+    terlambat = Math.max(0, terlambat);
+    double denda = terlambat * 1000;
+
+    pengembalian.setTerlambat(terlambat + " Hari");
+    pengembalian.setDenda(denda);
+
+    return pengembalianRepository.save(pengembalian);
+}
 
     // ===============================
     // DELETE
